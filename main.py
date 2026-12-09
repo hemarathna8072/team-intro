@@ -9,7 +9,7 @@ def get_batch_info():
     }
     
 def get_project_summary():
-    return "UST Trainee Project"
+    return "UST Trainee Project - Python Full Stack"
 
 
 def main():
