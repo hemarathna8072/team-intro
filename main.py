@@ -1,1 +1,8 @@
 # This is a deliberate typoo
+
+def get_batch_info():
+    return {
+        "batch_name": "UST Elevate",
+        "trainee_count": 40,
+        "start_date": "2026-12-08"
+    }
