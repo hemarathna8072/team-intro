@@ -1,3 +1,4 @@
+"""UST Trainee Project -- Sprint 1 build"""
 # This is a deliberate typoo
 
 def get_batch_info():
